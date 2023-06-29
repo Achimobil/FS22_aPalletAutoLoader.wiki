@@ -151,5 +151,4 @@ https://discord.gg/Va7JNnEkcW
 <li>Kögel template: https://forbidden-mods.de/filebase/file/27922-ls22-k%C3%B6gel-auflieger-paletten-autoloader/</li>
 </ul>
 
-![Logo_AL.png](https://bitbucket.org/repo/q95oBMn/images/3871685203-Logo_AL.png)
-![Logo_AL_Klein.png](https://bitbucket.org/repo/q95oBMn/images/2055749362-Logo_AL_Klein.png)
+![Logo_AL](https://github.com/Achimobil/FS22_aPalletAutoLoader/assets/65055783/c43fd19f-1205-4c8a-9487-124590fffef8)
