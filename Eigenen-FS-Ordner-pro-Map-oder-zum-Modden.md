@@ -22,4 +22,10 @@ Die weitere Vorgehensweise ist relativ simpel.
 3. Löschen der nicht benötigen sachen aus dem Ordner. Hierzu zählen die Ordner `mods`, 'modSettings' sowie alle cache und savegame order. Auch den screenshot ordner kann man löschen.
 4. Erstelle eine Verknüpfung auf dem desktop um den LS mit diesem Profil zu starten. 
    * Hierzu kopieren wir die normale Verknüpfung auf dem Desktop und nennen diese 'HolzerDev'.
-   * Mit rechtsklick auf die neue Verknüpfüng können wir die Eigenschaften öffnen
+   * Mit rechtsklick auf die neue Verknüpfüng können wir die Eigenschaften öffnen und dort sehen wir dann dieses Fenster: 
+![image](https://github.com/Achimobil/FS22_aPalletAutoLoader/assets/65055783/56adc02f-f928-489b-9b4e-ecac90108353)
+   * Im Textfeld an der markierten Stelle ist der komplette Pfad eurer LS Installation in Anführungszeichen eingetragen. Dahinter fügen wir jetzt folgendes ein: ` -profile E:\LS22Profile\HolzerDev -skipStartVideos` so dass die Ganze Zeile in meinem Fall so aussieht: `"C:\Program Files (x86)\Farming Simulator 2022\FarmingSimulator2022.exe" -profile E:\LS22Profile\HolzerDev -skipStartVideos` und bestätigen die Anpassung mit OK.
+Das war es schon. Wenn man jetzt den LS mit der Verknüpfung startet wird der `HolzerDev` Ordner benutzt und das Start Video übersprungen.
+
+# Zusatztip
+Wenn man oft mit einem bestimmten savegame arbeitet, so kann man in der Verknüpfung auch ein Savegame mit angeben. Hierzu einfach noch ` -autoStartSavegameId 1` angeben. 1 ist dabei die nummer des Savegames. 
